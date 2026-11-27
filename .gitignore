@@ -1,0 +1,14 @@
+# Build & signature artifacts
+*.idsig
+*.apk.idsig
+AuroraSpoof/build/
+*.class
+*.dex
+*.flat
+*.zip.tmp
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
