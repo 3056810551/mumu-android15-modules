@@ -1,7 +1,6 @@
 # Build & signature artifacts
 *.idsig
 *.apk.idsig
-AuroraSpoof/build/
 *.class
 *.dex
 *.flat
